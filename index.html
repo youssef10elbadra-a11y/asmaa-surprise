@@ -2,65 +2,91 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5eee2">
-<title>رحلة أسماء الجميلة</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f1e6">
+<title>رحلة أسماء | Asmaa's Journey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f7f0e5;--paper:#fffaf2;--sage:#89977b;--sage2:#dfe3d2;--ink:#4b3825;--gold:#b89a6a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Tahoma","Arial",sans-serif;line-height:1.9}
-.hero{min-height:80vh;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;background:linear-gradient(120deg,#fffaf1,#e9e2d0);overflow:hidden}
-.hero-copy{padding:clamp(28px,7vw,90px);text-align:center}.eyebrow{letter-spacing:2px;color:var(--sage);font-size:.9rem}.hero h1{font-size:clamp(2rem,5vw,4rem);line-height:1.4;margin:.25em 0;color:#60472d}.hero p{font-size:1.08rem;max-width:540px;margin:0 auto 24px}
-.hero-photo{height:80vh;min-height:480px;position:relative}.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center}
-.btn{display:inline-block;background:var(--sage);color:white;text-decoration:none;border:0;border-radius:999px;padding:12px 28px;font-size:1rem;cursor:pointer;box-shadow:0 8px 20px #89977b44}
-section{padding:64px 20px;max-width:1100px;margin:auto}.section-title{text-align:center;margin:0 0 30px;font-size:2rem;color:#60472d}.section-title small{display:block;font-size:.85rem;color:var(--sage);font-weight:normal}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.card{background:var(--paper);border:1px solid #e7dac5;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px #765a3210;transition:transform .25s}.card:hover{transform:translateY(-5px)}.card img{width:100%;height:320px;object-fit:cover;display:block}.card-body{padding:20px 22px;text-align:center}.number{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--sage);color:#fff;margin-bottom:6px}.card h3{margin:4px 0 8px}.card p{margin:0;color:#78664f}
-.divider{display:flex;align-items:center;gap:16px;justify-content:center;color:var(--sage);margin:42px auto;font-size:1rem}.divider:before,.divider:after{content:"";height:1px;background:#c8b895;flex:1;max-width:260px}
-.after-wrap{max-width:850px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;background:#fffaf2;border:1px solid #e6dac6;border-radius:26px;padding:22px;box-shadow:0 10px 30px #765a3210}.after-wrap img{width:100%;height:390px;object-fit:cover;border-radius:20px}.after-copy{text-align:center;padding:16px}.after-copy h3{font-size:1.6rem;margin:0 0 10px}.note{font-size:1.02rem;color:#75634c}
-.message{max-width:950px;margin:30px auto 70px;padding:clamp(28px,6vw,55px);border-radius:30px;background:linear-gradient(120deg,#e2e5d5,#f2eadb);position:relative;text-align:center;overflow:hidden}.message h2{margin:0 0 14px;font-size:2rem}.message p{max-width:720px;margin:10px auto}.signature{font-size:1.25rem;color:#68785e;margin-top:22px}
-footer{text-align:center;padding:25px;color:#8b795e} .heart{color:#9b8661;font-size:1.4rem}
-@media(max-width:720px){.hero{grid-template-columns:1fr}.hero-copy{order:2;padding:35px 22px}.hero-photo{order:1;height:48vh;min-height:300px}.cards{grid-template-columns:1fr}.card img{height:290px}.after-wrap{grid-template-columns:1fr}.after-wrap img{height:340px}.after-copy{padding:4px 10px}section{padding:48px 16px}}
+:root{--cream:#f8f3e9;--paper:#fffaf1;--ink:#493820;--muted:#786b55;--sage:#899678;--sage2:#e3e5d6;--line:#e8ddca;--gold:#b59b68}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Amiri',Georgia,serif;overflow-x:hidden}
+body:before,body:after{content:"✿";position:fixed;z-index:-1;color:#91a084;opacity:.11;font-size:210px;pointer-events:none}
+body:before{left:-85px;top:8px;transform:rotate(-25deg)}body:after{right:-90px;bottom:0;transform:rotate(22deg)}
+.langbar{position:absolute;top:18px;left:20px;z-index:10}.lang{border:1px solid #fff;background:#fffdf6e8;color:var(--ink);padding:9px 16px;border-radius:30px;font:600 13px 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 5px 20px #45351a12}
+.hero{min-height:510px;display:grid;grid-template-columns:1fr 1fr;background:linear-gradient(110deg,#f8f1e4 0%,#f8f1e4 48%,#e9e4d3 100%);position:relative;overflow:hidden}
+.hero-copy{padding:90px clamp(25px,7vw,95px) 60px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.eyebrow{font:600 11px 'DM Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:15px}
+h1{font-size:clamp(2.5rem,5vw,4.6rem);line-height:1.25;margin:0 0 16px;font-weight:700;color:#49371f}
+.hero p{font-size:21px;line-height:1.85;color:#79694e;margin:0;max-width:520px}
+.hero-photo{min-height:510px;position:relative}.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f8f1e4 0%,transparent 29%),linear-gradient(0deg,#f8f1e4 0%,transparent 18%)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.open{margin-top:25px;border:0;border-radius:40px;background:var(--sage);color:white;padding:13px 27px;font:600 14px 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 8px 20px #69795735;transition:.25s}
+.open:hover{transform:translateY(-3px);background:#748365}
+main{max-width:1120px;margin:auto;padding:55px 24px 70px}
+.section-head{text-align:center;margin:10px 0 30px}.small{font:600 11px 'DM Sans',sans-serif;letter-spacing:.17em;color:var(--sage);text-transform:uppercase}
+h2{font-size:clamp(2rem,4vw,3rem);margin:5px 0;color:var(--ink)}.flourish{color:var(--sage);font-size:22px;letter-spacing:10px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:850px;margin:0 auto}
+.card{background:#fffaf2;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 12px 35px #59462a0c;position:relative;transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #59462a18}
+.number{position:absolute;top:13px;left:13px;z-index:2;background:var(--sage);color:white;border-radius:12px;padding:5px 11px;font:600 14px 'DM Sans',sans-serif}
+.card img{width:100%;height:260px;object-fit:cover;display:block}
+.card-copy{text-align:center;padding:17px 23px 23px}.card h3{font-size:25px;margin:0 0 7px}.card p{font-size:17px;line-height:1.8;color:var(--muted);margin:0}.heart{color:#a68d67;font-size:20px;margin-top:8px}
+.timeline{display:flex;align-items:center;gap:16px;max-width:850px;margin:54px auto 38px;color:var(--gold)}
+.timeline:before,.timeline:after{content:"";height:1px;border-top:1px dashed #b9a77f;flex:1}
+.timeline span{background:var(--sage);color:white;width:90px;height:90px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.35;font-size:20px;box-shadow:0 8px 22px #73806428}
+.after-card{max-width:900px;margin:auto;display:grid;grid-template-columns:.95fr 1.05fr;background:#fffaf2;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 12px 35px #59462a0c;align-items:center}
+.after-photo-wrap{padding:24px;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#f1eadc,#e4e6d8)}
+.after-photo{width:min(290px,100%);aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:center 28%;border:8px solid #fffaf1;box-shadow:0 8px 28px #51452c24}
+.after-copy{padding:38px 35px}.after-copy h3{font-size:30px;margin:0 0 12px}.after-copy p{font-size:19px;line-height:1.9;color:var(--muted);margin:0}
+.note{margin:62px auto 0;max-width:1000px;border-radius:28px;background:linear-gradient(110deg,#e3e5d6,#f0eadb);padding:34px clamp(20px,5vw,58px);position:relative;overflow:hidden;text-align:center}
+.note:after{content:"✿";position:absolute;right:18px;bottom:-45px;font-size:160px;color:#899678;opacity:.18}
+.note h2{font-size:30px;margin:0 0 12px}.note p{font-size:19px;line-height:2;margin:0 auto;max-width:780px;color:#5f563f;position:relative;z-index:1}
+.note .closing{font-size:22px;font-weight:700;margin-top:14px;color:#566347}
+footer{text-align:center;padding:0 20px 38px;color:#8b806b;font-size:17px}
+[dir="ltr"] .hero-copy{align-items:flex-start}[dir="ltr"] .number{left:13px;right:auto}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero-copy{padding:36px 25px 35px;align-items:center;text-align:center;grid-row:2}.hero-photo{min-height:300px;height:300px;grid-row:1}.hero-photo:after{background:linear-gradient(0deg,#f8f1e4 0%,transparent 32%)}.cards{grid-template-columns:1fr;max-width:440px}.card img{height:250px}.after-card{grid-template-columns:1fr}.after-photo-wrap{padding:26px}.after-photo{width:235px}.after-copy{text-align:center;padding:26px 24px 32px}}
 </style>
 </head>
 <body>
-<header class="hero">
- <div class="hero-copy">
-  <div class="eyebrow">حكاية صغيرة من القلب</div>
-  <h1>كل مرحلة فيها حكاية…<br>وكل خطوة فيها معنى</h1>
-  <p>أسماء، هادي صفحات صغيرة كتحتافل برحلتك وبكل خطوة كتختاريها لنفسك، بمحبة واحترام.</p>
-  <a class="btn" href="#before">افتحي الحكاية ♡</a>
- </div>
- <div class="hero-photo"><img src="images/after-1.jpg" alt="صورة من مرحلة ما بعد الحجاب"></div>
+<div class="langbar"><button class="lang" id="langBtn" type="button">English</button></div>
+<header class="hero" id="top">
+  <div class="hero-copy">
+    <div class="eyebrow" data-ar="حكاية هادئة عن التغيير والنمو" data-en="A gentle story of change and growth">حكاية هادئة عن التغيير والنمو</div>
+    <h1 data-ar="رحلة صغيرة<br>صنعت فرقاً كبيراً" data-en="A Small Journey<br>That Made a Big Difference">رحلة صغيرة<br>صنعت فرقاً كبيراً</h1>
+    <p data-ar="قبل ZIF، كانت مجرد بداية...<br>وبعد ZIF، تستمر الحكاية بخطوات من اختيارها." data-en="Before ZIF, it was only a beginning...<br>After ZIF, her story continues, one choice at a time.">قبل ZIF، كانت مجرد بداية...<br>وبعد ZIF، تستمر الحكاية بخطوات من اختيارها.</p>
+    <button class="open" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})" data-ar="افتحي الحكاية ♡" data-en="Open the story ♡">افتحي الحكاية ♡</button>
+  </div>
+  <div class="hero-photo"><img src="images/hero-nature.jpg" alt="طبيعة هادئة وزهور التوليب"></div>
 </header>
-
-<section id="before">
- <h2 class="section-title">قبل الحجاب <small>ذكريات من مرحلة سابقة</small></h2>
- <div class="cards">
-  <article class="card">
-   <img src="images/before-1.jpg" alt="الصورة الأولى من قبل">
-   <div class="card-body"><span class="number">01</span><h3>بداية بسيطة وعفوية</h3><p>كانت مرحلة فيها البساطة والعفوية، وكل صورة كتحتافظ بذكرى من طريقها الخاص.</p></div>
-  </article>
-  <article class="card">
-   <img src="images/before-2.jpg" alt="الصورة الثانية من قبل">
-   <div class="card-body"><span class="number">02</span><h3>تفاصيل وذكريات</h3><p>لحظات عادية فشكلها، ولكنها جزء من الحكاية ومن الرحلة اللي كتستمر مع الوقت.</p></div>
-  </article>
- </div>
- <div class="divider">♡ رحلة فيها اختيارات ومعاني ♡</div>
-</section>
-
-<section id="after">
- <h2 class="section-title">بعد الحجاب <small>خطوة جديدة في رحلتك</small></h2>
- <div class="after-wrap">
-  <img src="images/after-1.jpg" alt="صورة البروفايل بعد الحجاب">
-  <div class="after-copy"><span class="number">03</span><h3>إطلالة جديدة</h3><p class="note">اختيار جديد، وإطلالة محتشمة وهادئة. الأجمل أن تكوني مرتاحة مع نفسك، وأن يكون كل تغيير نابعاً من قناعتك وقلبك.</p><span class="heart">♡</span></div>
- </div>
-</section>
-
-<section class="message">
- <h2>رسالة صغيرة ليك يا أسماء ♡</h2>
- <p>إلى كان الحجاب اختيارك اللي بغيتي تكملي فيه، نتمنى تلقاي فيه الراحة والطمأنينة، وتعيشيه بقناعة ومحبة، ماشي بالخوف ولا بضغط الناس.</p>
- <p>ما خاصكش تكوني كاملة، وماشي ضروري تكون كل الأيام سهلة. خذي وقتك، تعلمي، وسيري خطوة بخطوة. وإذا جاك نهار صعيب، تذكري علاش اخترتي هاد الطريق، وكوني رحيمة مع راسك.</p>
- <p>القيمة ديالك ما كتتقاسش غير بالمظهر؛ أنتِ تستاهلي الاحترام والدعم فكل مرحلة. الله يثبتك على الخير ويعطيك راحة البال.</p>
- <div class="signature">أنا كنتمنا ليك الخير والفرحة ديما ✨</div>
-</section>
-<footer>صُنعت بمحبة، باش تبقى هاد الحكاية ذكرى زوينة <span class="heart">♡</span></footer>
-</body></html>
+<main id="story">
+  <section>
+    <div class="section-head"><div class="small" data-ar="ذكريات من البدايات" data-en="Memories from the beginning">ذكريات من البدايات</div><h2 data-ar="قبل ZIF" data-en="Before ZIF">قبل ZIF</h2><div class="flourish">❧ ✿ ❧</div></div>
+    <div class="cards">
+      <article class="card"><span class="number">01</span><img src="images/before-1.jpg" alt="صورة من مرحلة قبل الحجاب"><div class="card-copy"><h3 data-ar="بداية بسيطة وعفوية" data-en="A Simple, Natural Beginning">بداية بسيطة وعفوية</h3><p data-ar="مرحلة مليئة بالبراءة والبساطة، وأحلام صغيرة تكبر مع الأيام." data-en="A time of simplicity and innocence, with little dreams growing day by day.">مرحلة مليئة بالبراءة والبساطة، وأحلام صغيرة تكبر مع الأيام.</p><div class="heart">♡</div></div></article>
+      <article class="card"><span class="number">02</span><img src="images/before-2.jpg" alt="ذكرى من مرحلة قبل الحجاب"><div class="card-copy"><h3 data-ar="ستايل هادئ وطبيعي" data-en="A Calm, Natural Style">ستايل هادئ وطبيعي</h3><p data-ar="ذكريات من وقت كانت الأمور أقل تعقيداً، وكان القلب مليئاً بالأمل." data-en="Memories of a time when things felt simpler and the heart was full of hope.">ذكريات من وقت كانت الأمور أقل تعقيداً، وكان القلب مليئاً بالأمل.</p><div class="heart">♡</div></div></article>
+    </div>
+  </section>
+  <div class="timeline"><span data-ar="رحلة<br>التغيير" data-en="The<br>Journey">رحلة<br>التغيير</span></div>
+  <section>
+    <div class="section-head"><div class="small" data-ar="خطوة جديدة في الحكاية" data-en="A New Chapter">خطوة جديدة في الحكاية</div><h2 data-ar="بعد ZIF" data-en="After ZIF">بعد ZIF</h2><div class="flourish">❧ ✿ ❧</div></div>
+    <article class="after-card"><div class="after-photo-wrap"><img class="after-photo" src="images/after-hijab.jpg" alt="صورة أسماء بالحجاب"></div><div class="after-copy"><span class="number">03</span><h3 data-ar="نسخة جديدة، أنا أفضل" data-en="A New Chapter, Growing Better">نسخة جديدة، أنا أفضل</h3><p data-ar="تعلمت، نضجت، وتغيرت للأفضل. أصبحت أكثر وعياً، أكثر هدوءاً، وأقرب إلى أحلامي. كل خطوة هي جزء من رحلتي الخاصة." data-en="I learned, grew, and changed in my own way. A little more aware, a little calmer, and closer to my dreams. Every step is part of my own journey.">تعلمت، نضجت، وتغيرت للأفضل. أصبحت أكثر وعياً، أكثر هدوءاً، وأقرب إلى أحلامي. كل خطوة هي جزء من رحلتي الخاصة.</p><div class="heart">♡</div></div></article>
+  </section>
+  <section class="note"><h2 data-ar="رسالة لكِ ♡" data-en="A Note for You ♡">رسالة لكِ ♡</h2>
+    <p data-ar="إلى كان الحجاب اختيارك اللي بغيتي تكملي فيه، نتمنى تلقاي فيه الراحة والطمأنينة، وتعيشيه بقناعة ومحبة، ماشي بالخوف ولا بضغط الناس. ما خاصكش تكوني كاملة، وماشي ضروري تكون كل الأيام سهلة. خذي وقتك، تعلمي، وسيري خطوة بخطوة. وإذا جاك نهار صعيب، تذكري علاش اخترتي هاد الطريق، وكوني رحيمة مع راسك. القيمة ديالك ما كتتقاسش غير بالمظهر؛ أنتِ تستاهلي الاحترام والدعم فكل مرحلة." data-en="If wearing hijab is the choice you want to continue with, may it bring you peace and comfort. Let it come from conviction and love, never fear or pressure. You do not have to be perfect, and not every day has to be easy. Take your time, learn, and move one step at a time. On a difficult day, remember why you chose this path, and be gentle with yourself. Your worth is never measured by appearance; you deserve respect and support at every stage.">إلى كان الحجاب اختيارك اللي بغيتي تكملي فيه، نتمنى تلقاي فيه الراحة والطمأنينة، وتعيشيه بقناعة ومحبة، ماشي بالخوف ولا بضغط الناس. ما خاصكش تكوني كاملة، وماشي ضروري تكون كل الأيام سهلة. خذي وقتك، تعلمي، وسيري خطوة بخطوة. وإذا جاك نهار صعيب، تذكري علاش اخترتي هاد الطريق، وكوني رحيمة مع راسك. القيمة ديالك ما كتتقاسش غير بالمظهر؛ أنتِ تستاهلي الاحترام والدعم فكل مرحلة.</p>
+    <p class="closing" data-ar="الله يثبتك على الخير ويعطيك راحة البال ✨" data-en="May you always find goodness, strength, and peace. ✨">الله يثبتك على الخير ويعطيك راحة البال ✨</p>
+  </section>
+</main>
+<footer data-ar="كل خطوة نحو الأفضل... هي نجاح بحد ذاتها ♡" data-en="Every step toward what feels right is a success of its own. ♡">كل خطوة نحو الأفضل... هي نجاح بحد ذاتها ♡</footer>
+<script>
+const btn=document.getElementById('langBtn');
+let english=false;
+btn.addEventListener('click',()=>{
+ english=!english;
+ document.documentElement.lang=english?'en':'ar';
+ document.documentElement.dir=english?'ltr':'rtl';
+ document.querySelectorAll('[data-ar][data-en]').forEach(el=>{el.innerHTML=english?el.dataset.en:el.dataset.ar});
+ btn.textContent=english?'العربية':'English';
+});
+</script>
+</body>
+</html>
